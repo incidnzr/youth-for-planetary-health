@@ -147,6 +147,51 @@ if (slider) {
 }
 
 
+// Featured Carousel (home page)
+const featured = document.getElementById('featuredCarousel');
+if (featured) {
+  const fSlides = featured.querySelectorAll('.featured-slide');
+  const fDotsBox = featured.querySelector('.featured-dots');
+  const fPrev = featured.querySelector('.featured-prev');
+  const fNext = featured.querySelector('.featured-next');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let fCurrent = 0;
+  let fTimer;
+
+  fSlides.forEach((_, i) => {
+    const dot = document.createElement('span');
+    dot.classList.add('testimonial-dot');
+    if (i === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => { fGo(i); fReset(); });
+    fDotsBox.appendChild(dot);
+  });
+  const fDots = fDotsBox.querySelectorAll('.testimonial-dot');
+
+  function fGo(i) {
+    fSlides[fCurrent].classList.remove('active');
+    fDots[fCurrent].classList.remove('active');
+    fCurrent = (i + fSlides.length) % fSlides.length;
+    fSlides[fCurrent].classList.add('active');
+    fDots[fCurrent].classList.add('active');
+  }
+
+  function fStart() {
+    if (!reduceMotion) fTimer = setInterval(() => fGo(fCurrent + 1), 8000);
+  }
+  function fStop() { clearInterval(fTimer); }
+  function fReset() { fStop(); fStart(); }
+
+  fNext.addEventListener('click', () => { fGo(fCurrent + 1); fReset(); });
+  fPrev.addEventListener('click', () => { fGo(fCurrent - 1); fReset(); });
+  featured.addEventListener('mouseenter', fStop);
+  featured.addEventListener('mouseleave', fStart);
+  featured.addEventListener('focusin', fStop);
+  featured.addEventListener('focusout', fStart);
+
+  fStart();
+}
+
+
 // Blog Category Filter
 const filterBtns = document.querySelectorAll('.filter-btn');
 if (filterBtns.length > 0) {
