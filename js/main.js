@@ -1,20 +1,46 @@
-// Mobile navigation toggle
-const mobileToggle = document.getElementById('mobileToggle');
-const navLinks = document.querySelector('.nav-links');
+// ── Header & Footer include ────────────────────────────────────────────────
+(function () {
+  const page = location.pathname.split('/').pop() || 'index.html';
 
-if (mobileToggle) {
-  mobileToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
-    const icon = mobileToggle.querySelector('i');
-    if (navLinks.classList.contains('active')) {
-      icon.classList.remove('fa-bars');
-      icon.classList.add('fa-times');
-    } else {
-      icon.classList.remove('fa-times');
-      icon.classList.add('fa-bars');
+  function loadInclude(id, file, callback) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    fetch(file)
+      .then(r => r.text())
+      .then(html => {
+        el.outerHTML = html;
+        if (callback) callback();
+      })
+      .catch(() => console.warn('Could not load', file));
+  }
+
+  function markActiveLink() {
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.classList.remove('active');
+      const href = a.getAttribute('href');
+      if (href === page || (page === '' && href === 'index.html')) {
+        a.classList.add('active');
+      }
+    });
+    // mobile toggle re-bind after inject
+    const toggle = document.getElementById('mobileToggle');
+    const links  = document.querySelector('.nav-links');
+    if (toggle && links) {
+      toggle.addEventListener('click', () => {
+        links.classList.toggle('active');
+        const icon = toggle.querySelector('i');
+        icon.classList.toggle('fa-bars');
+        icon.classList.toggle('fa-times');
+      });
     }
-  });
-}
+  }
+
+  loadInclude('site-header', 'header.html', markActiveLink);
+  loadInclude('site-footer', 'footer.html');
+})();
+
+// Mobile navigation toggle — handled inside loadInclude callback above
+// (mobileToggle and navLinks are injected dynamically, so we bind there)
 
 // Close mobile menu when clicking a link
 document.querySelectorAll('.nav-links a').forEach(link => {
