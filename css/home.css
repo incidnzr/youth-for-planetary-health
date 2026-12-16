@@ -1,0 +1,152 @@
+/* =====================================================================
+   HOME PAGE EXTRAS  — only what index.html needs beyond theme.css
+   Scoped to body.home so other pages are not affected.
+   ===================================================================== */
+
+/* ---------- Section tone helpers (home only) ---------- */
+body.home .tone-cream { background: var(--p-cream); }
+body.home .tone-mint  { background: var(--p-mint); }
+body.home .tone-sky   { background: var(--p-sky); }
+body.home .tone-blush { background: var(--p-blush); }
+body.home .tone-lav   { background: var(--p-lav); }
+body.home .tone-fade  { background: linear-gradient(135deg, var(--p-sky), var(--p-mint)); }
+
+body.home .section.tone-sky.tone-featured { padding: 36px 0 28px; }
+
+/* ---------- Hero ---------- */
+body.home .hero { padding: 44px 0 40px; }
+
+body.home .hero::before {
+  background: linear-gradient(115deg, rgba(18, 62, 58, 0.58) 0%, rgba(18, 62, 58, 0.2) 100%);
+}
+
+body.home .hero::after,
+body.home .hero .container::before,
+body.home .hero .container::after { display: none; }
+
+body.home .hero-content { max-width: none; }
+
+body.home .hero-two-col {
+  grid-template-columns: 1fr 1.2fr;
+  gap: 18px;
+  align-items: stretch;
+  margin: 0;
+}
+
+body.home .hero-col,
+body.home .hero-col + .hero-col {
+  background: rgba(252, 250, 244, 0.15);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 22px;
+  padding: 22px 26px;
+  gap: 8px;
+  box-shadow: 0 12px 34px rgba(12, 48, 44, 0.18);
+  justify-content: center;
+}
+
+body.home .hero-col-label {
+  color: #e6a505;
+  font-size: 0.72rem;
+  letter-spacing: 1.6px;
+}
+
+body.home .hero-col-text {
+  color: var(--text-white);
+  font-size: clamp(0.95rem, 1.35vw, 1.08rem);
+  line-height: 1.6;
+}
+
+body.home .hero-cta { margin-top: 18px; gap: 12px; }
+
+body.home .hero-cta .btn-primary {
+  background: #fdf0c8;
+  color: var(--p-ink);
+}
+body.home .hero-cta .btn-primary:hover { background: #fff; color: var(--p-ink); }
+
+body.home .hero-cta .btn-hero-outline {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.85);
+  color: #fff;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+body.home .hero-cta .btn-hero-outline:hover { background: #fff; color: var(--p-ink); }
+
+@media (max-width: 768px) {
+  body.home .hero { padding: 28px 0 28px; }
+  body.home .hero-two-col { grid-template-columns: 1fr; gap: 12px; }
+  body.home .hero-col,
+  body.home .hero-col + .hero-col { padding: 18px 20px; }
+}
+
+/* ---------- What We Do — coloured cards ---------- */
+body.home .card-grid {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+body.home .card {
+  padding: 20px 16px 22px;
+  border-radius: 20px;
+  box-shadow: none;
+}
+body.home .card:hover { transform: translateY(-4px); box-shadow: var(--p-shadow); }
+body.home .card:nth-child(1) { background: var(--p-butter); }
+body.home .card:nth-child(2) { background: var(--p-sky); }
+body.home .card:nth-child(3) { background: var(--p-blush); }
+body.home .card:nth-child(4) { background: var(--p-lav); }
+body.home .card:nth-child(5) { background: #fff; }
+
+body.home .card-icon {
+  width: 48px; height: 48px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.25rem;
+  box-shadow: var(--p-shadow-sm);
+}
+body.home .card h3 { font-size: 1rem; margin-bottom: 6px; }
+body.home .card p  { font-size: 0.86rem; line-height: 1.5; margin: 0; }
+
+@media (max-width: 1000px) { body.home .card-grid { grid-template-columns: repeat(3,1fr); } }
+@media (max-width: 640px)  { body.home .card-grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 400px)  { body.home .card-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Vision & Mission ---------- */
+body.home .two-column { gap: 18px; max-width: 880px; }
+body.home .vision-box, body.home .mission-box { padding: 22px 26px; }
+body.home .vision-box h3, body.home .mission-box h3 { font-size: 1.05rem; color: var(--p-ink); margin-bottom: 6px; }
+body.home .vision-box p,  body.home .mission-box p  { margin: 0; font-size: 0.95rem; }
+body.home .center-text { margin-top: 18px; }
+
+/* ---------- About split ---------- */
+body.home .about-split { gap: 44px; }
+body.home .about-split-image img { height: 330px; border-radius: 26px; box-shadow: var(--p-shadow); }
+body.home .about-split-text .section-subtitle { margin-bottom: 14px; }
+body.home .about-split-text .lead { font-size: 1.05rem; line-height: 1.6; }
+body.home .about-split-text p { font-size: 0.95rem; }
+
+@media (max-width: 768px) {
+  body.home .about-split { gap: 22px; }
+  body.home .about-split-image img { height: 220px; }
+}
+
+/* ---------- Featured carousel ---------- */
+body.home .featured-carousel .un-highlight {
+  background: #fff;
+  border: 1px solid var(--p-line);
+  border-radius: 22px;
+  box-shadow: var(--p-shadow);
+}
+body.home .featured-carousel .un-highlight-badge { background: var(--p-butter); color: #7a5a00; }
+body.home .featured-carousel .un-tag { color: #5b7470; }
+body.home .featured-carousel .un-highlight-text h2 { color: var(--p-ink); }
+body.home .featured-carousel .un-quote { border-left-color: #f0c75e; color: var(--p-ink); }
+body.home .featured-carousel .un-letter-card { background: var(--p-sky); border: none; border-radius: 16px; }
+body.home .featured-carousel .un-letter-icon { color: #4a8fb0; }
+body.home .featured-carousel .un-letter-date { color: #8a6200 !important; }
+body.home .featured-image img { box-shadow: var(--p-shadow-sm); }

@@ -18,34 +18,16 @@
   <meta name="twitter:description"
     content="A growing global youth movement working towards a healthier planet and healthier people.">
   <meta name="twitter:image" content="assets/images/header.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <!-- Font Awesome for icons (free) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-  <!-- Header & Navigation -->
-  <header>
-    <div class="container">
-      <nav class="navbar">
-        <a href="index.html" class="logo">
-          <img src="assets/images/logo2.png" alt="Planetary Health Youth" class="logo-img logo-desktop">
-          <img src="assets/images/logo.png" alt="Planetary Health Youth" class="logo-img logo-mobile">
-        </a>
-        <ul class="nav-links">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="what-we-do.html">What We Do</a></li>
-          <li><a href="members.html">Who We Are</a></li>
-          <li><a href="events.html">Activities</a></li>
-          <li><a href="get-involved.html">Get Involved</a></li>
-        </ul>
-        <button class="mobile-toggle" id="mobileToggle">
-          <i class="fas fa-bars"></i>
-        </button>
-      </nav>
-    </div>
-  </header>
+    <div id="site-header"></div>
 
   <!-- Hero Section -->
   <section class="hero"
@@ -73,8 +55,92 @@
     </div>
   </section>
 
+  <!-- UN STI Forum Highlight -->
+  <section class="section tone-sky tone-featured">
+    <div class="container">
+      <div class="featured-carousel" id="featuredCarousel" role="region" aria-roledescription="carousel" aria-label="Featured news and projects">
+        <div class="featured-track">
+        <div class="featured-slide active" aria-roledescription="slide" aria-label="1 of 3">
+        <div class="un-highlight">
+          <div class="un-highlight-badge">
+            <i class="fas fa-globe"></i> Featured News
+          </div>
+          <div class="un-highlight-body">
+            <div class="un-highlight-text">
+              <span class="un-tag">🌍 United Nations · May 5, 2026</span>
+              <h2>Healthy Planet, Healthy Minds and Brains: Science for Resilient Cities and Communities</h2>
+              <p>We hosted a side event at the <strong>UN Science, Technology and Innovation Forum</strong> on the
+                links between planetary crisis, brain health, and mental well-being, especially among young people.
+                Our speakers shared evidence-backed perspectives, from heatwaves raising suicide rates by 3% in young
+                adults to the case for brain-positive urban systems.</p>
+              <p class="un-quote">"Mental and brain health must be integrated into urban planning, climate policy, and
+                sustainable development frameworks."</p>
+              <a href="https://lnkd.in/eRmPU7ym" target="_blank" rel="noopener" class="link-arrow">Watch the full event
+                video <i class="fas fa-play-circle"></i></a>
+            </div>
+            <div class="un-highlight-letter">
+              <div class="un-letter-card">
+                <div class="un-letter-icon"><i class="fas fa-users"></i></div>
+                <p><strong>Speakers</strong></p>
+                <p>Dr. Joshua Wortzel<br>Dr. Maria Neira<br>Ms. Toni-Shae Freckleton<br>Ms. Leyla McCurdy<br>Dr. Rym
+                  Ayadi<br>Amb. Hamad Sayyar</p>
+                <p class="un-letter-date">May 5, 2026</p>
+                <p>UN STI Forum<br><em>New York</em></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="featured-slide" aria-roledescription="slide" aria-label="2 of 3">
+          <div class="un-highlight">
+            <div class="un-highlight-badge">
+              <i class="fas fa-seedling"></i> Featured Project
+            </div>
+            <div class="un-highlight-body un-highlight-body-image">
+              <div class="un-highlight-text">
+                <span class="un-tag">🌍 Rwanda · EU Youth Empowerment Fund</span>
+                <h2>NeuroClimate Rwanda: Building Climate Resilience &amp; Neurodiversity Awareness</h2>
+                <p>Selected for funding by the EU-funded Youth Empowerment Fund, this project makes climate resilience neuro-inclusive in Nyamasheke District, Rwanda. We will train 60 teachers, host two community forums, and run workshops for caregivers on climate adaptation and eco-anxiety.</p>
+                <a href="events.html#project-rwanda" class="link-arrow">Read more about the project <i
+                    class="fas fa-arrow-right"></i></a>
+              </div>
+              <div class="featured-image">
+                <img src="assets/events/project-rwanda.jpg" loading="lazy" alt="NeuroClimate Rwanda project banner">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="featured-slide" aria-roledescription="slide" aria-label="3 of 3">
+          <div class="un-highlight">
+            <div class="un-highlight-badge">
+              <i class="fas fa-seedling"></i> Featured Project
+            </div>
+            <div class="un-highlight-body un-highlight-body-image">
+              <div class="un-highlight-text">
+                <span class="un-tag">🌍 Aceh, Indonesia · EU Youth Empowerment Fund</span>
+                <h2>SAPHYRA: Hygiene &amp; Mental Health for Women After Floods in Aceh</h2>
+                <p>Selected for funding by the EU-funded Youth Empowerment Fund and led with GEN-A, SAPHYRA brings hygiene support and mental health care to women in flood-affected communities in Aceh. We will train 30 youth peer counselors, distribute dignity kits, and run group counseling workshops.</p>
+                <a href="events.html#project-aceh" class="link-arrow">Read more about the project <i
+                    class="fas fa-arrow-right"></i></a>
+              </div>
+              <div class="featured-image">
+                <img src="assets/events/project-aceh-saphyra.jpg" loading="lazy" alt="SAPHYRA project banner">
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="testimonial-btn featured-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonial-dots featured-dots"></div>
+          <button class="testimonial-btn featured-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- About Teaser Section -->
-  <section class="section">
+  <section class="section tone-cream">
     <div class="container">
       <div class="about-split">
         <div class="about-split-image">
@@ -100,7 +166,7 @@
   </section>
 
   <!-- What We Do Preview (5 Cards) -->
-  <section class="section section-alt">
+  <section class="section tone-mint">
     <div class="container">
       <div class="section-header">
         <h2>What We Do</h2>
@@ -140,8 +206,29 @@
     </div>
   </section>
 
+  <!-- Vision & Mission Teaser -->
+  <section class="section tone-cream">
+    <div class="container">
+      <div class="two-column">
+        <div class="vision-box">
+          <h3>Our Vision</h3>
+          <p>A generation of empowered youth safeguarding planetary health so people and ecosystems can thrive,
+            everywhere.</p>
+        </div>
+        <div class="mission-box">
+          <h3>Our Mission</h3>
+          <p>To mobilize, educate, and empower young people worldwide to advance planetary health.</p>
+        </div>
+      </div>
+      <div class="center-text">
+        <a href="about.html#vision-mission" class="link-arrow">Read our full vision and mission <i
+            class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
   <!-- Club Spotlight Teaser -->
-  <section class="section">
+  <section class="section tone-blush">
     <div class="container">
       <div class="section-header">
         <h2>Clubs in Action</h2>
@@ -161,7 +248,7 @@
   </section>
 
   <!-- Testimonials Slider -->
-  <section class="section section-alt">
+  <section class="section tone-lav">
     <div class="container">
       <div class="section-header">
         <h2>Voices From Our Community</h2>
@@ -287,113 +374,8 @@
     </div>
   </section>
 
-  <!-- Vision & Mission Teaser -->
-  <section class="section">
-    <div class="container">
-      <div class="two-column">
-        <div class="vision-box">
-          <h3>Our Vision</h3>
-          <p>A generation of empowered youth safeguarding planetary health so people and ecosystems can thrive,
-            everywhere.</p>
-        </div>
-        <div class="mission-box">
-          <h3>Our Mission</h3>
-          <p>To mobilize, educate, and empower young people worldwide to advance planetary health.</p>
-        </div>
-      </div>
-      <div class="center-text">
-        <a href="about.html#vision-mission" class="link-arrow">Read our full vision and mission <i
-            class="fas fa-arrow-right"></i></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- UN STI Forum Highlight -->
-  <section class="section section-alt">
-    <div class="container">
-      <div class="featured-carousel" id="featuredCarousel" role="region" aria-roledescription="carousel" aria-label="Featured news and projects">
-        <div class="featured-track">
-        <div class="featured-slide active" aria-roledescription="slide" aria-label="1 of 3">
-        <div class="un-highlight">
-          <div class="un-highlight-badge">
-            <i class="fas fa-globe"></i> Featured News
-          </div>
-          <div class="un-highlight-body">
-            <div class="un-highlight-text">
-              <span class="un-tag">🌍 United Nations · May 5, 2026</span>
-              <h2>Healthy Planet, Healthy Minds and Brains: Science for Resilient Cities and Communities</h2>
-              <p>We hosted a side event at the <strong>UN Science, Technology and Innovation Forum</strong> on the
-                links between planetary crisis, brain health, and mental well-being, especially among young people.
-                Our speakers shared evidence-backed perspectives, from heatwaves raising suicide rates by 3% in young
-                adults to the case for brain-positive urban systems.</p>
-              <p class="un-quote">"Mental and brain health must be integrated into urban planning, climate policy, and
-                sustainable development frameworks."</p>
-              <a href="https://lnkd.in/eRmPU7ym" target="_blank" rel="noopener" class="link-arrow">Watch the full event
-                video <i class="fas fa-play-circle"></i></a>
-            </div>
-            <div class="un-highlight-letter">
-              <div class="un-letter-card">
-                <div class="un-letter-icon"><i class="fas fa-users"></i></div>
-                <p><strong>Speakers</strong></p>
-                <p>Dr. Joshua Wortzel<br>Dr. Maria Neira<br>Ms. Toni-Shae Freckleton<br>Ms. Leyla McCurdy<br>Dr. Rym
-                  Ayadi<br>Amb. Hamad Sayyar</p>
-                <p class="un-letter-date">May 5, 2026</p>
-                <p>UN STI Forum<br><em>New York</em></p>
-              </div>
-            </div>
-          </div>
-        </div>
-        </div>
-        <div class="featured-slide" aria-roledescription="slide" aria-label="2 of 3">
-          <div class="un-highlight">
-            <div class="un-highlight-badge">
-              <i class="fas fa-seedling"></i> Featured Project
-            </div>
-            <div class="un-highlight-body un-highlight-body-image">
-              <div class="un-highlight-text">
-                <span class="un-tag">🌍 Rwanda · EU Youth Empowerment Fund</span>
-                <h2>NeuroClimate Rwanda: Building Climate Resilience &amp; Neurodiversity Awareness</h2>
-                <p>Selected for funding by the EU-funded Youth Empowerment Fund, this project makes climate resilience neuro-inclusive in Nyamasheke District, Rwanda. We will train 60 teachers, host two community forums, and run workshops for caregivers on climate adaptation and eco-anxiety.</p>
-                <a href="events.html#project-rwanda" class="link-arrow">Read more about the project <i
-                    class="fas fa-arrow-right"></i></a>
-              </div>
-              <div class="featured-image">
-                <img src="assets/events/project-rwanda.jpg" loading="lazy" alt="NeuroClimate Rwanda project banner">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="featured-slide" aria-roledescription="slide" aria-label="3 of 3">
-          <div class="un-highlight">
-            <div class="un-highlight-badge">
-              <i class="fas fa-seedling"></i> Featured Project
-            </div>
-            <div class="un-highlight-body un-highlight-body-image">
-              <div class="un-highlight-text">
-                <span class="un-tag">🌍 Aceh, Indonesia · EU Youth Empowerment Fund</span>
-                <h2>SAPHYRA: Hygiene &amp; Mental Health for Women After Floods in Aceh</h2>
-                <p>Selected for funding by the EU-funded Youth Empowerment Fund and led with GEN-A, SAPHYRA brings hygiene support and mental health care to women in flood-affected communities in Aceh. We will train 30 youth peer counselors, distribute dignity kits, and run group counseling workshops.</p>
-                <a href="events.html#project-aceh" class="link-arrow">Read more about the project <i
-                    class="fas fa-arrow-right"></i></a>
-              </div>
-              <div class="featured-image">
-                <img src="assets/events/project-aceh-saphyra.jpg" loading="lazy" alt="SAPHYRA project banner">
-              </div>
-            </div>
-          </div>
-        </div>
-        </div>
-        <div class="testimonial-controls">
-          <button class="testimonial-btn featured-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
-          <div class="testimonial-dots featured-dots"></div>
-          <button class="testimonial-btn featured-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Partners & Allies -->
-  <section class="section">
+  <section class="section tone-cream">
     <div class="container">
       <div class="section-header">
         <h2>Our Partners & Allies</h2>
@@ -482,7 +464,7 @@
   </section>
 
   <!-- Newsletter Signup (Netlify Form) -->
-  <section class="section section-alt">
+  <section class="section tone-fade">
     <div class="container">
       <div class="newsletter-box">
         <h2>Stay Connected</h2>
@@ -498,21 +480,7 @@
   </section>
 
   <!-- Footer with CTAs -->
-    <footer class="footer">
-    <div class="container">
-      <div class="footer-social">
-        <h4>Follow Us</h4>
-        <div class="social-links">
-          <a href="https://www.instagram.com/YouthforPlanetaryHealth" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/company/youth-for-planetary-health" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://www.youtube.com/@YouthforPlanetaryHealth" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 Planetary Health Youth. A youth-led organization within the Planetary Health Alliance community. Official member of the <a href="https://www.planetaryhealthalliance.org" target="_blank" rel="noopener">Planetary Health Alliance</a>.</p>
-      </div>
-    </div>
-  </footer>
+    <div id="site-footer"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="js/main.js"></script>
